@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-05T14:56:57Z",
+  "generatedAt": "2026-11-26T07:06:57Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -163,6 +163,23 @@
       }
     },
     {
+      "bundleId": "crown.crown-profile.01f89e9a",
+      "name": "光遇",
+      "summary": "光遇",
+      "author": "2510538639q-sketch",
+      "game": "光遇",
+      "tags": [],
+      "updatedAt": "2026-11-20T04:41:02Z",
+      "url": "../profiles/crown-profile/crown-profile-01f89e9a.crown.json",
+      "layoutBasis": {
+        "widthPx": 2376,
+        "heightPx": 1080,
+        "densityDpi": 480,
+        "density": 3,
+        "orientation": "landscape"
+      }
+    },
+    {
       "bundleId": "crown.crown-profile.0bc71a71",
       "name": "通用",
       "summary": "由于作者是用k50做的，别的设备可能会有点大小边界的问题。几乎完美利用手机串流的黑边作为功能区，解决了黑边既没用又突兀的感觉。\n功能介绍：边界分为上下左右4块区域，左上角可移动左键，右上角可移动右键，左下角方向键，右下角移动鼠标。点击串流简化信息（有个隐形手柄）",
@@ -176,6 +193,25 @@
         "heightPx": 1080,
         "densityDpi": 420,
         "density": 2.625,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.0c786804",
+      "name": "手柄配合",
+      "summary": "手柄按键不够用，凑按键",
+      "author": "凯旋穷叭叭",
+      "game": "自用备份",
+      "tags": [
+        "辅助手柄"
+      ],
+      "updatedAt": "2026-11-26T07:06:57Z",
+      "url": "../profiles/crown-profile/crown-profile-0c786804.crown.json",
+      "layoutBasis": {
+        "widthPx": 1920,
+        "heightPx": 1080,
+        "densityDpi": 369,
+        "density": 2.3062500953674316,
         "orientation": "landscape"
       }
     },
@@ -445,6 +481,25 @@
         "heightPx": 1080,
         "densityDpi": 440,
         "density": 2.75,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.3.62f8536d",
+      "name": "无主之地3",
+      "summary": "",
+      "author": "alimhmdi468-arch",
+      "game": "GTA V",
+      "tags": [
+        "45"
+      ],
+      "updatedAt": "2026-11-22T22:50:10Z",
+      "url": "../profiles/gta-v/3-62f8536d.crown.json",
+      "layoutBasis": {
+        "widthPx": 2251,
+        "heightPx": 1080,
+        "densityDpi": 450,
+        "density": 2.8125,
         "orientation": "landscape"
       }
     },
