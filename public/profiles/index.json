@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T07:06:57Z",
+  "generatedAt": "2026-12-03T18:19:57Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -254,6 +254,23 @@
       }
     },
     {
+      "bundleId": "crown.crown-profile.5f2bf323",
+      "name": "明日方舟：终末地",
+      "summary": "基本上满足远程游玩",
+      "author": "whale9264",
+      "game": "明日方舟：终末地",
+      "tags": [],
+      "updatedAt": "2026-11-26T11:58:53Z",
+      "url": "../profiles/crown-profile/crown-profile-5f2bf323.crown.json",
+      "layoutBasis": {
+        "widthPx": 3168,
+        "heightPx": 1440,
+        "densityDpi": 640,
+        "density": 4,
+        "orientation": "landscape"
+      }
+    },
+    {
       "bundleId": "crown.crown-profile.66f61513",
       "name": "通用低分辨率",
       "summary": "上一套布局的k50低分辨率版。也是我主用的布局。由于作者是用k50做的，别的设备可能会有点大小边界的问题。几乎完美利用手机串流的黑边作为功能区，解决了黑边既没用又突兀的感觉。\n功能介绍：边界分为上下左右4块区域，左上角可移动左键，右上角可移动右键，左下角方向键，右下角移动鼠标。点击串流简化信息（有个隐形手柄）",
@@ -375,6 +392,25 @@
         "heightPx": 1216,
         "densityDpi": 476,
         "density": 2.9750001430511475,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.y700.3831fa22",
+      "name": "鸣潮 Y700 无极",
+      "summary": "紧密贴合原按键",
+      "author": "咯咯哒",
+      "game": "鸣潮",
+      "tags": [
+        "鸣潮"
+      ],
+      "updatedAt": "2026-12-03T18:19:57Z",
+      "url": "../profiles/crown-profile/y700-3831fa22.crown.json",
+      "layoutBasis": {
+        "widthPx": 2560,
+        "heightPx": 1600,
+        "densityDpi": 360,
+        "density": 2.25,
         "orientation": "landscape"
       }
     },
