@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T18:19:57Z",
+  "generatedAt": "2026-12-11T16:53:29Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -127,6 +127,25 @@
       }
     },
     {
+      "bundleId": "crown.15t.78fba1f5",
+      "name": "鸣潮 · 一加 15T",
+      "summary": "紧密适配一加15T-1080p分辨率",
+      "author": "咯咯哒",
+      "game": "鸣潮",
+      "tags": [
+        "鸣潮"
+      ],
+      "updatedAt": "2026-12-04T16:44:55Z",
+      "url": "../profiles/crown-profile/15t-78fba1f5.crown.json",
+      "layoutBasis": {
+        "widthPx": 2344,
+        "heightPx": 1080,
+        "densityDpi": 480,
+        "density": 3,
+        "orientation": "landscape"
+      }
+    },
+    {
       "bundleId": "crown.16-9.05cf8cdf",
       "name": "16：9掌机用系统快捷键",
       "summary": "四个隐形按键设置在屏幕四个角落，分别是tab，alt，F4，win＋D。其中win＋D可以一键回到桌面，而alt与tab组合可以快速切换窗口，与F4组合可以一键关闭当前窗口。",
@@ -140,6 +159,25 @@
         "heightPx": 1080,
         "densityDpi": 360,
         "density": 2.25,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.1k.a541ab3f",
+      "name": "蓝色星原（1k画面）",
+      "summary": "提供一个过渡方案",
+      "author": "绘梨衣awa",
+      "game": "蓝色星原",
+      "tags": [
+        "黄鸡"
+      ],
+      "updatedAt": "2026-12-07T20:30:33Z",
+      "url": "../profiles/crown-profile/1k-a541ab3f.crown.json",
+      "layoutBasis": {
+        "widthPx": 2202,
+        "heightPx": 1080,
+        "densityDpi": 480,
+        "density": 3,
         "orientation": "landscape"
       }
     },
@@ -288,6 +326,42 @@
       }
     },
     {
+      "bundleId": "crown.crown-profile.92319e85",
+      "name": "地平线-手柄",
+      "summary": "地平线赛车手柄映射：双摇杆 + 扳机/肩键 + ABXY 全按键布局，适配 2304×1440 横屏，导入即玩。",
+      "author": "Roambus",
+      "game": "极限竞速-地平线",
+      "tags": [
+        "赛车游戏"
+      ],
+      "updatedAt": "2026-12-05T20:51:04Z",
+      "url": "../profiles/crown-profile/crown-profile-92319e85.crown.json",
+      "layoutBasis": {
+        "widthPx": 2304,
+        "heightPx": 1440,
+        "densityDpi": 400,
+        "density": 2.5,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.c160d137",
+      "name": "平板原神",
+      "summary": "平板分辨率2800*1840。\n其中“隐藏”按钮用于直接切换到另一套配置“平板原神隐藏按键”，与此配置互相切换，可以达到快捷显示/隐藏按键的效果。",
+      "author": "chiangkaishek9876",
+      "game": "原神",
+      "tags": [],
+      "updatedAt": "2026-12-06T16:19:15Z",
+      "url": "../profiles/crown-profile/crown-profile-c160d137.crown.json",
+      "layoutBasis": {
+        "widthPx": 2800,
+        "heightPx": 1840,
+        "densityDpi": 360,
+        "density": 2.25,
+        "orientation": "landscape"
+      }
+    },
+    {
       "bundleId": "crown.crown-profile.d20c7108",
       "name": "我的世界通用版",
       "summary": "",
@@ -301,6 +375,40 @@
         "heightPx": 1080,
         "densityDpi": 420,
         "density": 2.625,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.d99ee514",
+      "name": "星布谷地",
+      "summary": "右上角一键隐藏按钮方便触屏点击，右半屏触控板控件滑视角好使",
+      "author": "gmaox",
+      "game": "星布谷地",
+      "tags": [],
+      "updatedAt": "2026-12-11T16:53:29Z",
+      "url": "../profiles/crown-profile/crown-profile-d99ee514.crown.json",
+      "layoutBasis": {
+        "widthPx": 2400,
+        "heightPx": 1080,
+        "densityDpi": 480,
+        "density": 3,
+        "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.f37624d5",
+      "name": "平板原神隐藏按键",
+      "summary": "平板分辨率2800*1840。\n此配置唯一按钮用于直接切换到另一套配置“平板原神”，与此配置互相切换，可以达到快捷显示/隐藏按键的效果。",
+      "author": "chiangkaishek9876",
+      "game": "原神",
+      "tags": [],
+      "updatedAt": "2026-12-06T16:20:40Z",
+      "url": "../profiles/crown-profile/crown-profile-f37624d5.crown.json",
+      "layoutBasis": {
+        "widthPx": 2800,
+        "heightPx": 1840,
+        "densityDpi": 360,
+        "density": 2.25,
         "orientation": "landscape"
       }
     },
